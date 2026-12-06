@@ -1,9 +1,0 @@
-{{ define "main" }}
-<h1>{{ .Title }}</h1>
-{{ range .RegularPagesRecursive }}
-<article>
-  <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
-  <p>{{ .Description }}</p>
-</article>
-{{ end }}
-{{ end }}

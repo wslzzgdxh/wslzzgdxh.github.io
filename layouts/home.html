@@ -1,0 +1,24 @@
+{{ define "main" }}
+<header class="page-header">
+  <h1>{{ .Title }}</h1>
+</header>
+<div class="post-content">
+  {{ .Content }}
+  <p><a href="https://github.com/wslzzgdxh">GitHub</a></p>
+  <h2>文章分类</h2>
+  <ul>
+    {{ range .Sections }}
+    <li>
+      <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+      {{ with .Sections }}
+      <ul>
+        {{ range . }}
+        <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+        {{ end }}
+      </ul>
+      {{ end }}
+    </li>
+    {{ end }}
+  </ul>
+</div>
+{{ end }}
