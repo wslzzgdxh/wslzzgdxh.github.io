@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>两关节机械臂 · RRT 实验室</title>
+<style>
+:root{color-scheme:dark;--foreground:#e9f0fa;--muted-foreground:#a8bad0;--blue:#58c7ff;--red:#fb788d;--green:#62e8a9;--orange:#ffba68;background:#0a1321;color:var(--foreground);font:16px system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0}main{width:min(100% - 32px,1000px);margin:clamp(24px,6vw,64px) auto}h1{font-size:clamp(1.65rem,4vw,3rem);margin:0}p{line-height:1.65;color:var(--muted-foreground)}.plots{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}canvas{width:100%;background:#101e30;border:1px solid #2b415a;border-radius:12px}.controls{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}button{font:inherit;border:1px solid #435d7b;background:#162840;color:inherit;border-radius:8px;padding:10px 15px;cursor:pointer}button:first-child{background:#58c7ff;color:#091323;border-color:transparent;font-weight:650}button:disabled{opacity:.5;cursor:default}button:focus-visible{outline:2px solid #ffba68;outline-offset:3px}.explanation{min-height:110px;border-left:3px solid #58c7ff;background:#101e30;padding:14px 18px;border-radius:4px 10px 10px 4px}.explanation p{margin:6px 0 0}.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:.875rem;margin:12px 0;color:var(--muted-foreground)}.legend b{color:var(--mark);margin-right:4px}
+</style></head>
+<body><main id="two-link-rrt">
+<h1>两关节机械臂 · RRT 实验室</h1>
+<p>从起点长出一棵树，观察随机采样如何带机械臂绕过圆形障碍。</p>
+<div class="plots"><canvas width="340" height="300" role="img" aria-label="机械臂和障碍物"></canvas><canvas width="340" height="300" role="img" aria-label="关节角空间中的树、采样和碰撞区域"></canvas></div>
+<div class="legend"><span style="--mark:var(--orange)"><b>×</b>随机样本</span><span style="--mark:var(--blue)"><b>━</b>搜索树或候选边</span><span style="--mark:var(--red)"><b>■</b>碰撞</span><span style="--mark:var(--green)"><b>━</b>最终路径</span></div>
+<div class="controls"><button type="button">下一步 · 随机采样</button><button id="auto" type="button">自动播放</button><button id="reset" type="button">重新开始</button></div>
+<section class="explanation" aria-live="polite"><strong role="status">准备开始 · 树只有起点</strong><p id="detail">点击下一步，抽取第一组关节角度。</p></section>
+</main><script src="rrt.js"></script></body></html>
