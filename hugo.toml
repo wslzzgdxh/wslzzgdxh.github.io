@@ -1,7 +1,7 @@
 baseURL = "https://wslzzgdxh.github.io/"
 languageCode = "zh-CN"
 defaultContentLanguage = "zh"
-title = "Wangjie 的技术笔记"
+title = "wslzzgdxh 的技术笔记"
 theme = "PaperMod"
 
 [params]
