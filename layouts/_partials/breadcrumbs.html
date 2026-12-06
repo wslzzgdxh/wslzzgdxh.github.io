@@ -1,0 +1,10 @@
+{{- if and (not .IsHome) (.Param "ShowBreadCrumbs") }}
+<nav class="breadcrumbs" aria-label="当前位置">
+  <ol class="breadcrumb-trail">
+    {{- range .Ancestors.Reverse }}
+    <li><a href="{{ .RelPermalink }}">{{ if .IsHome }}首页{{ else }}{{ .LinkTitle }}{{ end }}</a></li>
+    {{- end }}
+    <li aria-current="page">{{ .LinkTitle }}</li>
+  </ol>
+</nav>
+{{- end }}

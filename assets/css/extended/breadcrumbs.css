@@ -1,0 +1,28 @@
+.breadcrumb-trail {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: .2rem .5rem;
+    list-style: none;
+    margin-block-end: .75rem;
+}
+
+.breadcrumb-trail li + li::before {
+    content: "›" / "";
+    margin-inline-end: .5rem;
+}
+
+.breadcrumb-trail a {
+    text-decoration: underline;
+    text-underline-offset: .15em;
+}
+
+.breadcrumb-trail [aria-current="page"] {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+body:has(.breadcrumb-trail a[href="/robotics/"]) #menu a[href="/robotics/"] span {
+    font-weight: 500;
+    border-bottom: 2px solid currentColor;
+}
